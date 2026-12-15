@@ -1,1 +1,103 @@
 
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ohio Valley Sports and Recreation Foundation</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      min-height: 100vh;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      background: #ffffff;
+
+      font-family: Arial, sans-serif;
+
+      text-align: center;
+
+      padding: 20px;
+
+    }
+
+    .container {
+
+      max-width: 650px;
+
+    }
+
+    .logo {
+
+      width: 100%;
+
+      max-width: 350px;
+
+      height: auto;
+
+      display: block;
+
+      margin: 0 auto 25px;
+
+    }
+
+    h1 {
+
+      color: #222222;
+
+      font-size: 25px;
+
+      line-height: 1.4;
+
+      letter-spacing: 1px;
+
+      margin: 0;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <img
+
+      src="ovsr-logo.png"
+
+      alt="OVSR Foundation Logo"
+
+      class="logo"
+
+    >
+
+    <h1>OHIO VALLEY SPORTS AND RECREATION FOUNDATION</h1>
+
+  </main>
+
+</body>
+
+</html>
