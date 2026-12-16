@@ -1,102 +1,512 @@
-
-
 <!DOCTYPE html>
 
 <html lang="en">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Ohio Valley Sports and Recreation Foundation</title>
+<title>OVSR | Ohio Valley Sports & Recreation</title>
 
-  <style>
+<style>
 
-    * {
+:root {
 
-      box-sizing: border-box;
+  --navy:#080d3c;
 
-    }
+  --orange:#ff9417;
 
-    body {
+  --purple:#b52ce8;
 
-      margin: 0;
+  --cyan:#08d9e8;
 
-      min-height: 100vh;
+  --red:#ed1831;
 
-      display: flex;
+  --yellow:#ffe500;
 
-      justify-content: center;
+}
 
-      align-items: center;
+* { box-sizing:border-box; }
 
-      background: #ffffff;
+html { scroll-behavior:smooth; }
 
-      font-family: Arial, sans-serif;
+body {
 
-      text-align: center;
+  margin:0;
 
-      padding: 20px;
+  font-family:Arial,Helvetica,sans-serif;
 
-    }
+  color:#17213a;
 
-    .container {
+  background:#f5f7fc;
 
-      max-width: 650px;
+}
 
-    }
+header {
 
-    .logo {
+  background:var(--navy);
 
-      width: 100%;
+  text-align:center;
 
-      max-width: 350px;
+  padding:35px 18px 25px;
 
-      height: auto;
+}
 
-      display: block;
+.logo {
 
-      margin: 0 auto 25px;
+  width:min(100%,850px);
 
-    }
+  height:auto;
 
-    h1 {
+  display:block;
 
-      color: #222222;
+  margin:auto;
 
-      font-size: 25px;
+}
 
-      line-height: 1.4;
+nav {
 
-      letter-spacing: 1px;
+  background:#101747;
 
-      margin: 0;
+  display:flex;
 
-    }
+  justify-content:center;
 
-  </style>
+  flex-wrap:wrap;
+
+  gap:8px;
+
+  padding:15px;
+
+}
+
+nav a {
+
+  color:white;
+
+  text-decoration:none;
+
+  padding:10px 16px;
+
+  font-weight:bold;
+
+  border-radius:5px;
+
+}
+
+nav a:hover { background:#26346e; }
+
+.hero {
+
+  background:linear-gradient(120deg,#090e40,#202b70);
+
+  color:white;
+
+  text-align:center;
+
+  padding:85px 20px;
+
+  border-bottom:7px solid var(--cyan);
+
+}
+
+.hero h1 { font-size:clamp(32px,6vw,55px); margin:0 0 18px; }
+
+.hero p { font-size:20px; line-height:1.6; max-width:750px; margin:0 auto 25px; }
+
+.button {
+
+  display:inline-block;
+
+  background:var(--orange);
+
+  color:#101039;
+
+  text-decoration:none;
+
+  font-weight:bold;
+
+  padding:14px 25px;
+
+  border-radius:6px;
+
+  margin:7px;
+
+}
+
+.button:hover { background:var(--yellow); }
+
+section { padding:65px 20px; }
+
+.container { max-width:1100px; margin:auto; }
+
+.section-title {
+
+  text-align:center;
+
+  color:var(--navy);
+
+  font-size:34px;
+
+  margin:0 0 18px;
+
+}
+
+.accent {
+
+  width:85px;
+
+  height:6px;
+
+  background:linear-gradient(90deg,var(--orange),var(--purple),var(--cyan),var(--red),var(--yellow));
+
+  margin:0 auto 35px;
+
+  border-radius:5px;
+
+}
+
+.intro {
+
+  text-align:center;
+
+  font-size:19px;
+
+  line-height:1.8;
+
+  max-width:850px;
+
+  margin:auto;
+
+}
+
+.cards {
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+  gap:22px;
+
+}
+
+.card {
+
+  background:white;
+
+  padding:30px 24px;
+
+  border-radius:10px;
+
+  box-shadow:0 5px 20px #10174712;
+
+  border-top:5px solid var(--cyan);
+
+}
+
+.card:nth-child(2) { border-color:var(--purple); }
+
+.card:nth-child(3) { border-color:var(--orange); }
+
+.card:nth-child(4) { border-color:var(--red); }
+
+.card h3 { color:var(--navy); font-size:22px; }
+
+.card p { line-height:1.7; }
+
+.dark {
+
+  background:var(--navy);
+
+  color:white;
+
+}
+
+.dark .section-title { color:white; }
+
+.dark .card { color:#17213a; }
+
+.contact {
+
+  text-align:center;
+
+  background:white;
+
+  border-radius:10px;
+
+  padding:35px 20px;
+
+  max-width:750px;
+
+  margin:auto;
+
+}
+
+.contact a { color:#252b83; font-weight:bold; }
+
+footer {
+
+  background:#070b30;
+
+  color:white;
+
+  text-align:center;
+
+  padding:30px 15px;
+
+  line-height:1.8;
+
+  border-top:6px solid var(--purple);
+
+}
+
+footer p { margin:5px; }
+
+@media(max-width:600px) {
+
+  .hero { padding:60px 18px; }
+
+  section { padding:48px 18px; }
+
+  nav { gap:2px; }
+
+  nav a { padding:9px; font-size:13px; }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <main class="container">
+<header>
 
-    <img
+  <img class="logo" src="ovsr-logo.jpeg" alt="OVSR Logo">
 
-      src="ovsr-logo.png"
+</header>
 
-      alt="OVSR Foundation Logo"
+<nav>
 
-      class="logo"
+  <a href="#about">About</a>
 
-    >
+  <a href="#programs">Programs</a>
 
-    <h1>OHIO VALLEY SPORTS AND RECREATION FOUNDATION</h1>
+  <a href="#events">Events</a>
 
-  </main>
+  <a href="#volunteer">Get Involved</a>
+
+  <a href="#contact">Contact</a>
+
+</nav>
+
+<div class="hero">
+
+  <h1>Building Stronger Communities Through Recreation</h1>
+
+  <p>Creating opportunities for young people and families through affordable sports, recreation, and community involvement.</p>
+
+  <a class="button" href="#programs">Explore Our Programs</a>
+
+  <a class="button" href="#contact">Get Involved</a>
+
+</div>
+
+<section id="about">
+
+  <div class="container">
+
+    <h2 class="section-title">Who We Are</h2>
+
+    <div class="accent"></div>
+
+    <p class="intro">
+
+      The Ohio Valley Sports and Recreation Foundation (OVSR) is a nonprofit organization dedicated to making youth sports and recreational opportunities more accessible to families throughout our communities.
+
+      <br><br>
+
+      We believe every child deserves the opportunity to participate, learn new skills, build friendships, and experience the benefits of being involved in their community.
+
+      <br><br>
+
+      Through partnerships, community support, and local initiatives, we work to create affordable opportunities for the next generation.
+
+    </p>
+
+  </div>
+
+</section>
+
+<section id="programs" class="dark">
+
+  <div class="container">
+
+    <h2 class="section-title">Youth Programs</h2>
+
+    <div class="accent"></div>
+
+    <p class="intro">Helping young people discover their potential through sports, recreation, and positive experiences.</p>
+
+    <br><br>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>Youth Golf</h3>
+
+        <p>Introducing young golfers to the game through instruction, skill development, and opportunities to enjoy the sport.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Youth Sports</h3>
+
+        <p>Creating affordable opportunities for children to participate in sports, develop skills, and build confidence.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Outdoor Recreation</h3>
+
+        <p>Encouraging young people and families to enjoy outdoor activities, parks, and recreational spaces.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Community Programs</h3>
+
+        <p>Connecting families and young people through activities that encourage teamwork, leadership, and involvement.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="events">
+
+  <div class="container">
+
+    <h2 class="section-title">Events & Community</h2>
+
+    <div class="accent"></div>
+
+    <p class="intro">
+
+      Community events bring people together, create lasting memories, and help support recreational opportunities for local youth.
+
+    </p>
+
+    <br><br>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>WV Day Jamboree</h3>
+
+        <p>A community celebration focused on West Virginia pride, family entertainment, and bringing our community together.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Golf Events</h3>
+
+        <p>Supporting youth golf opportunities and community fundraising through local golf activities and events.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Community Recreation</h3>
+
+        <p>Working toward expanded recreational opportunities and better spaces for families and young people.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="volunteer" class="dark">
+
+  <div class="container">
+
+    <h2 class="section-title">Get Involved</h2>
+
+    <div class="accent"></div>
+
+    <p class="intro">
+
+      Strong communities are built by people who care.
+
+      <br><br>
+
+      Whether you are interested in volunteering, sponsoring a program, partnering with OVSR, or supporting youth recreation, there is a place for you.
+
+      <br><br>
+
+      Together, we can create more opportunities for the next generation.
+
+    </p>
+
+    <center>
+
+      <a class="button" href="#contact">Partner With OVSR</a>
+
+    </center>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <div class="container">
+
+    <h2 class="section-title">Contact OVSR</h2>
+
+    <div class="accent"></div>
+
+    <div class="contact">
+
+      <h3>Ohio Valley Sports and Recreation Foundation</h3>
+
+      <p>Interested in programs, partnerships, volunteering, or supporting our mission?</p>
+
+      <p>Email: <a href="mailto:ovsrfoundation@gmail.com">ovsrfoundation@gmail.com</a></p>
+
+      <p>Phone: <a href="tel:3046704884">304-670-4884</a></p>
+
+      <a class="button" href="mailto:ovsrfoundation@gmail.com">Email Our Foundation</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <p><strong>Ohio Valley Sports and Recreation Foundation</strong></p>
+
+  <p>Providing affordable youth sports recreation and community involvement throughout the Ohio Valley.</p>
+
+  <p>© 2026 OVSR. All rights reserved.</p>
+
+</footer>
 
 </body>
 
